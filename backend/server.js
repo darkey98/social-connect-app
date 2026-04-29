@@ -3,7 +3,8 @@ import cors from "cors";
 import mongoose from "mongoose";
 import postRoutes from "./routes/post.routes.js";
 import userRoutes from "./routes/user.routes.js";
-
+import dotenv from "dotenv"
+dotenv.config();
 const app = express();
 
 app.use(cors());
@@ -15,7 +16,7 @@ app.use(express.static("uploads"));
 const start = async () => {
   try {
     await mongoose.connect(
-      "mongodb+srv://nikhil:nikhil%40123@cluster0.o5ohf.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+      process.env.MONGO_DB_URL
     );
     console.log("Database connected successfully ✅");
     app.listen(9090, () => {
