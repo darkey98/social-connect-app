@@ -1,0 +1,22 @@
+{"timestamp":"00:00:03.105","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:54.480","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:56.212","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:57.276","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:57.449","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:57.645","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:57.990","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:58.186","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:58.301","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:58.500","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:58.684","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:58.815","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:59.003","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:59.114","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:59.199","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:00:59.317","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:01:30.705","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:01:31.199","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:01:31.350","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:01:31.860","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:01:32.002","source":"Browser","level":"LOG","message":"registering"}
+{"timestamp":"00:01:42.077","source":"Server","level":"WARN","message":"⚠ Blocked cross-origin request to Next.js dev resource /_next/webpack-hmr from \"192.168.29.60\".\nCross-origin access to Next.js dev resources is blocked by default for safety.\n\nTo allow this host in development, add it to \"allowedDevOrigins\" in next.config.js and restart the dev server:\n\n// next.config.js\nmodule.exports = {\n  allowedDevOrigins: ['192.168.29.60'],\n}\n\nRead more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins"}
